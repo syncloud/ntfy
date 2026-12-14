@@ -5,13 +5,13 @@ local golang = '1.25.14';
 local python = '3.12-slim-bookworm';
 local playwright = 'mcr.microsoft.com/playwright:v1.48.2-jammy';
 local debian = 'bookworm-slim';
-local platform = '26.08.01';
+local platform = '26.12.01';
 local store_publisher = 'stable-346';
-local distro_default = 'bookworm';
+local distro_default = 'trixie';
 local push_faker_host = 'push.mozaws.net';
 local push_faker_port = '8090';
 local push_faker_tls_port = '443';
-local distros = ['bookworm', 'buster'];
+local distros = ['trixie', 'bookworm'];
 
 local platform_image(distro) =
   'syncloud/platform-' + distro + ':' + platform;
